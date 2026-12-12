@@ -1,0 +1,9 @@
+{
+  "version": "0.8.0",
+  "signature": "ORfXAT1qXlSHTYgxXyrtRibaxkKkCE2zJG69D4cL3gHEHE8k5XVYvxSY/7gcpZuM0G6z1zmtOsePvLR27N5yAg==",
+  "requires": "6.6",
+  "requires_php": "7.4",
+  "package": "https://raw.githubusercontent.com/achulquan/gatiki-release/main/gatiki-0.8.0.bin",
+  "enc": true,
+  "revoked": []
+}
