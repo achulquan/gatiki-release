@@ -1,6 +1,6 @@
 {
   "version": "0.24.46",
-  "signature": "Xzb+HKjoOfoQv68MswFy7UYKnjtWODgZA7O2hbrnoZGWyiC+Y1xvP3/EbY0JMdrLcsrjLNnNvTR/VzjjTCm2AQ==",
+  "signature": "aM7x2m9c9RkYPNrcYO7xTzAM+pYe6NjNVgtPSW6H97svo2fTQFkV5gxDmO914SQM8VxVwIXprkoP4TvkNjjFBQ==",
   "requires": "6.6",
   "requires_php": "7.4",
   "package": "https://raw.githubusercontent.com/achulquan/gatiki-release/main/gatiki-0.24.46.bin",
