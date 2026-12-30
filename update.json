@@ -1,9 +1,9 @@
 {
-  "version": "0.24.51",
-  "signature": "9k2o91JquOw2yoheEkNac/kyi1WPXueZW1hVLKz8/KrfekTyBr4O0bUb6/SjUhXBwBHTPGz2/enjGSBkGJzPAg==",
+  "version": "0.24.52",
+  "signature": "bAd0BpkPVL0ZfYxUvdZw83g5eZTT0pcV/xkKaoB1qd5UIlnSyyiL7L3d0uCUPnHzvRhq/hYBrOby6dBH0jpwDA==",
   "requires": "6.6",
   "requires_php": "7.4",
-  "package": "https://raw.githubusercontent.com/achulquan/gatiki-release/main/gatiki-0.24.51.bin",
+  "package": "https://raw.githubusercontent.com/achulquan/gatiki-release/main/gatiki-0.24.52.bin",
   "enc": true,
   "revoked": []
 }
